@@ -148,8 +148,74 @@
                     skills 
                     options
                 </tr>
+
+                <tr>
+                    <td><label for="color">Favorite Colour</label></td>
+                    <td><input type="color" id="color" value="#ff6600"></td>
+                </tr>
+                <tr>
+                    <td><label for="rating">Satisfication</label></td>
+                    <td>
+                        <input type="range" id="rating" min="0" max="100" value="75">
+                        <output for="rating">75</output>%
+                    </td>
+                </tr>
+
                 </table>
             </fieldset>
+
+            <br>
+            <!-- UPLOADS -->
+             <fieldset>
+                <legend><b>UPLOADS</b></legend>
+                <table cellpadding="8">
+                    <tr>
+                        <td><label for="photo">Profile Photo</label></td>
+                        <td>
+                            <input type="file" id="photo">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="doc">Document</label></td>
+                        <td>
+                            <input type="file" id="doc" accept=".pdf,.doc,.docx">
+                        </td>
+                    </tr>
+                </table>
+             </fieldset>
+
+             <br>
+
+             <!-- Progress bar and meter -->
+              <fieldset>
+                <legend><b>Profile Strength</b></legend>
+                <label for="prog">Completion:</label>
+                <progress id="prog" value="70" max="100">70%</progress>
+                <br><br>
+          <label for="mtr">Secur      ity:</label>
+                <meter id="mtr" min="0" max="100" low="30" high="70" value="80">80</meter> Strong
+              </fieldset>
+        <!-- Terms -->
+         <fieldset>
+            <legend><b>Agreement</b></legend>
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I agree to the <a href="#">Terms &amp; Conditions</a>*</label>
+            <br>
+            <input type="checkbox" id="news">
+            <label for="news">Subscribe to the newsletter</label>
+         </fieldset>
+
+         <!-- Buttons -->
+          <center>
+            <button type="submit">🚀 Submit</button>
+            <button type="reset">Reset</button>
+            <button type="button" onclick="alert('Saved as draft!')">Save Draft</button>
+            <input type="submit" value="Register Now">
+            <input type="reset" value="Clear All">
+          </center>
     </form>
+
+    <hr width="80%">
+    <center><small>&copy; 2026 Form = Built with pure HTML</small></center>
 </body>
 </html>
